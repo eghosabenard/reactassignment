@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* Wrapper */
+.jh-wrapper {
+  padding: 10px;
+}
+
+/* Main layout */
+.jh-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 220px 1fr 220px;
+  gap: 12px;
+}
+
+/* Sidebar */
+.jh-sidebar {
+  background: #fff;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.jh-sidebar ul {
+  list-style: none;
+}
+
+.jh-sidebar li {
+  padding: 8px 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.jh-sidebar li:hover {
+  background: #f2f2f2;
+}
+
+/* Banner */
+.jh-banner {
+  background: #6b3b8f;
+  color: #fff;
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.jh-text h1 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.jh-price {
+  background: #ff9900;
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.jh-price span {
+  font-size: 22px;
+}
+
+.jh-text p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.jh-image {
+  max-width: 50%;
+  height: auto;
+}
+
+/* Promo card */
+.jh-promo {
+  background: #ff9900;
+  color: #fff;
+  border-radius: 6px;
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.jh-promo h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.jh-promo p {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.jh-promo button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #fff;
+  color: #ff9900;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.jh-promo button:hover {
+  opacity: 0.9;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 900px) {
+  .jh-container {
+    grid-template-columns: 1fr;
+  }
+
+  .jh-sidebar {
+    display: none;
+  }
+
+  .jh-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .jh-image {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+}
